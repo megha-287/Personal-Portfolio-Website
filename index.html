@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+</head>
+
+<body>
+    <main>
+        <h1>Megha's Portfolio</h1>
+        <hr>
+        <hr>
+        <h4>...Welcome to my portfolio...</h4>
+    </main>
+    <nav>
+        <fieldset>
+            <legend>
+                <h1>Home</h1>
+        </legend>
+            <a href="#about"><h4>About Me</h4></a>
+            <a href="#details"><h4>Personal Profile</h4></a>
+            <a href="#education"><h4>Education</h4></a>
+            <a href="#skills"><h4>Skiils & Competencies</h4></a>
+            <a href="#education"><h4>Work Experience</h4></a>
+            <a href="#myProjects"><h4>Project Details</h4></a>
+            <a href="#cont" target="_blank"><h4>Contact</h4></a>
+        </fieldset>
+    </nav>
+    <hr><hr>
+    <aside>
+        <label for="links"><h2>Quick Links</h2></label>
+        <img src="images/linked logo.png" alt="linkedin logo">
+        <a href="https://www.linkedin.com/in/megha-nigam-6a14a2197/" target="_blank">linkedin Profile </a>
+    </aside>
+    <br><hr><hr>
+    <article id="about">
+        <h2>About Me</h2>
+        <p>I am driven by pure curiosity and a relentless passion for what is possible. I see every single day as a
+            fresh chance to explore, create, and inspire. Let us dive in and make something amazing happen right now!.I
+            love to find new sounds and share them.</p>
+    </article>
+    <hr>
+    <hr>
+    <article id="details">
+        <h2>Personal Details</h2>
+        <div>Here are some personal details about me...</div>
+        <ul>
+            <li>Name: Megha</li>
+            <li>Age: 25</li>
+            <li>Location: India</li>
+            <li>Email: megha@example.com</li>
+        </ul>
+    </article>
+    <hr>
+    <hr>
+    <article id="education">
+        <h2>Educational Background</h2>
+        <div>Here are my educational qualifications...</div>
+        <table border="1">
+            <tr>
+                <th colspan="5">Degree/Diploma</th>
+            <tr>
+                <th rowspan="7">Details</th>
+            </tr>
+            <tr>
+                <td> </td>
+                <th>10 <sup>th</sup></th>
+                <th>12 <sup>th</sup></th>
+                <th>Graduation</th>
+            </tr>
+            <tr>
+                <th>Course/stream</th>
+                <td>science</td>
+                <td>science</td>
+                <td>B.tech</td>
+            </tr>
+            <tr>
+                <th>Year of passing</th>
+                <td>2016</td>
+                <td>2108</td>
+                <td>2023</td>
+            </tr>
+            <tr>
+                <th>Board</Body></th>
+                <td>CBSE</td>
+                <td>CBSE</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <th>School/University</th>
+                <td>K.V. Mahoba, U.P.</td>
+                <td>T.J.I.S Kanpur, U.P</td>
+                <td>GLA University Mathura, U.P.</td>
+            </tr>
+            <tr>
+                <th>Grades</th>
+                <td>94%</td>
+                <td>73%</td>
+                <td>78%</td>
+            </tr>
+        </table>
+    </article>
+    <hr><hr>
+    <article id="skiis">
+        <h2>SKILLS & COMPETENCIES</h2>
+        <div>Here are some of my Tech. and professnoal skills...</div>
+        <ul><li><h3>Technical Skiils</h3></li>
+            <ul>
+                <li>HTML</li>
+                 <ul><li>basic level</li></ul>
+                <li>CSS</li>
+                 <ul><li>basic level</li></ul>
+                <li>JavaScript</li>
+                <ul><li>basic level</li></ul>
+                <li>Git and Github</li>
+                 <ul type="circle"><li>intermidiate level</li></ul>
+            </ul>
+            <hr>
+        <li><h3>Soft skills</h3></li>
+        <ol type="i" start="1">
+            <li>problem solving</li>
+            <li>team player</li>
+            <li>good listener</li>
+        </ol>
+    </ul>
+    </article>
+    <hr><hr>
+    <article id="work">
+        <h2>Work Experince</h2>
+        <p>
+            Experienced game developer with 4 years building high-performance, real-time slot games and interactive
+focus on clean, code and cross-team collaboration.
+        </p>
+    </article>
+    <hr><hr>
+    <article id="myProjects">
+        <h2 id="Projects">Projects</h2>
+        <div>Here is list of some of my projects...</div>
+        <ul>
+            <li>online voating system</li>
+            <li>multipurpose mobile app</li>
+            <li>portfolio website</li>
+        </ul>
+    </article>
+    <hr><hr>
+   <article id="cont">
+    <fieldset>
+    <h2>Contact</h2>
+    <form action="/submit" method="post">
+        <h5>Provide details to hear from my side...</h5>
+        <label for="name">Name: </label>
+        <input type="text" placeholder="enter your full name" required><br>
+        <label for="Email">Email: </label>
+        <input type="email" placeholder="enter Email" required><br>
+        <label for="age"> Age: </label>
+        <input type="number" placeholder="enter your age"><br>
+        <label for="mobile no.">Contact: </label>
+        <input type="text" placeholder="enter your contact no." required><br>
+        <!-- for attribute is associated with id -->
+        <label>Gender: </label>
+        <label for="male">Male
+            <input type="radio"  id= "male" name="gen" value="male">
+        </label>
+        <label for="female">female
+            <input type="radio"  id= "female" name="gen" value="female">
+        </label>
+        <label for="other">other
+            <input type="radio" id="other" name="gen" value="other">
+        </label>
+         <br>
+         <label> Favourate color: </label>
+         <input type="color" placeholder="pick your Favourate color">
+         <br>
+        <fieldset>
+            <legend>Prefered mode:</legend>
+            <label>
+                <input type="checkbox" name="mode" value="call">call
+            </label>
+            <label>
+                <input type="checkbox" name="mode" value="message">text
+            </label>
+            <label>
+                <input type="checkbox" name="mode" value="mail">email
+            </label>
+         <br>
+        </fieldset>
+        <label>Social Media: </label>
+        <input type="url" placeholder="provide any of your social media account url"><br>
+        <label>Password: </label>
+        <input type="password" placeholder="password" ><br><br>
+        <label for="date">Date & Time: </label>
+        <input type="datetime-local">
+        <br><br><br><br>
+        <input type="submit" value="SUBMIT">
+        <input type="RESET" value="RESET">
+
+    </form>
+    </fieldset>
+   </article>
+   <hr>
+   &copy; 2026, megha
+
+</body>
+
+</html>
